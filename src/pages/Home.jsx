@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import axios from "../api/axios";
 import { useNavigate } from "react-router-dom";
-import jwt_decode from "jwt-decode";
 
 export default function Home() {
   const [books, setBooks] = useState([]);
